@@ -1,0 +1,295 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ONG YUKI no Halloween — Ajudando com Magia</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <h1 class="logo">🎃 ONG YUKI</h1>
+      <nav class="nav-menu" id="navMenu">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger">☰</button>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <h2>Espalhando Esperança e Magia!</h2>
+          <p>Com o espírito de Halloween, transformamos doações em sorrisos e solidariedade.</p>
+          <a class="btn primary" href="#projetos">Conhecer Projetos</a>
+        </div>
+        <div class="hero-visual">
+          <img src="images/hero.jpg" alt="Decoração de Halloween com abóboras e luzes">
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="about">
+      <h2>Sobre Nós</h2>
+      <div class="about-content grid">
+        <div class="about-text">
+          <p>Somos uma ONG encantada que mistura solidariedade com diversão! Acreditamos que a magia do Halloween pode inspirar boas ações durante todo o ano.</p>
+          <p>Nosso foco é ajudar comunidades carentes com eventos temáticos</p>
+        </div>
+        <div class="about-isual">
+          <img src="imagens" alt="Equipe com fantasias de Halloween em evento beneficente">
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="projects">
+      <h2>Projetos Assombrados 😈</h2>
+      <p> acreditamos que por meio do hallowen podemos não só trazer uma estetica estrangeira assim como podemos trazer diversão para as criancas</p>
+      <div class="grid projects-grid">
+        <article class="card">
+          <img src="esqueletin.webp" alt="Crianças com fantasias recebendo doces">
+          <h3>Doces & Sorrisos</h3>
+          <p>Campanha de arrecadação de doces para comunidades carentes.</p>
+          <a href="#" class="btn secondary">Ver Mais</a>
+        </article>
+
+        <article class="card">
+          <img src="img/ong_mundo_fantasia.jpg" alt="Evento noturno com decoração temática">
+          <h3>Noite do Bem</h3>
+          <p>Evento beneficente com música, fantasia e arrecadação de fundos.</p>
+          <a href="#" class="btn secondary">Ver Mais</a>
+        </article>
+
+        <article class="card">
+          <img src="images/projeto3.jpg" alt="Voluntários distribuindo brinquedos">
+          <h3>Brinquedos Encantados</h3>
+          <p>Doações de brinquedos e oficinas temáticas para crianças.</p>
+          <a href="#" class="btn secondary">Ver Mais</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato" class="contact">
+      <h2>Contato</h2>
+      <form class="form">
+        <label>Nome</label>
+        <input type="text" placeholder="Seu nome" required>
+        <label>Email</label>
+        <input type="email" placeholder="seuemail@exemplo.com" required>
+        <label>Mensagem</label>
+        <textarea placeholder="Escreva sua mensagem..." required></textarea>
+        <button type="submit" class="btn primary">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 ONG Halloween — Feito com 🎃 e CSS3</p>
+  </footer>
+
+  <script>
+    // Menu mobile
+    document.getElementById('hamburger').addEventListener('click', () => {
+      document.getElementById('navMenu').classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
+
+
+:root {
+  /* 🎃 Tema Halloween */
+  --color-primary:  #800080; 
+  --color-primary-700: #ff6600;
+  --color-secondary: #6a0dad;
+  --color-bg: #1a1a1a;
+  --color-surface: #262626;
+  --color-text: #f8f8f8;
+  --color-muted: #999;
+  --color-accent: #ffb400;
+  --color-danger: #ff4040;
+
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 32px;
+  --space-xl: 48px;
+}
+
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: "Poppins", sans-serif; }
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+img { max-width: 100%; border-radius: 12px; }
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+/* Navbar */
+.navbar {
+  background: var(--color-surface);
+  padding: var(--space-sm);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  color: var(--color-primary);
+  font-size: 1.5rem;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-menu ul {
+  list-style: none;
+  display: flex;
+  gap: var(--space-md);
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: var(--color-text);
+  transition: 0.3s;
+}
+
+.nav-menu a:hover {
+  color: var(--color-primary);
+}
+
+/* Menu mobile */
+.hamburger {
+  background: none;
+  border: none;
+  color: var(--color-text);
+  font-size: 1.5rem;
+  display: none;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .hamburger { display: block; }
+  .nav-menu { display: none; flex-direction: column; }
+  .nav-menu.active { display: flex; background: var(--color-surface); padding: 10px; }
+}
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: var(--space-xl) var(--space-md);
+  gap: var(--space-lg);
+}
+
+.hero-content h2 {
+  font-size: 2.2rem;
+  color: var(--color-accent);
+}
+
+.hero p { margin: var(--space-sm) 0; }
+
+/* Sections */
+section { padding: var(--space-xl) var(--space-md); }
+
+h2 { color: var(--color-primary); margin-bottom: var(--space-md); }
+
+/* Cards */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-lg);
+}
+
+.card {
+  background: var(--color-surface);
+  padding: var(--space-md);
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card h3 { color: var(--color-accent); margin: var(--space-sm) 0; }
+
+/* Botões */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn.primary {
+  background: var(--color-primary);
+}
+
+.btn.primary:hover {
+  background: var(--color-primary-700);
+}
+
+.btn.secondary {
+  background: var(--color-secondary);
+}
+
+.btn.secondary:hover {
+  background: #8b25e0;
+}
+
+/* Formulário */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  max-width: 500px;
+}
+
+input, textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  background: #333;
+  color: #fff;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: var(--space-md);
+  background: var(--color-surface);
+  margin-top: var(--space-lg);
+}
+
+
+
+
+
